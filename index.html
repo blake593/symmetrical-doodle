@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlashiE | Marketing Digital Inteligente en Guayaquil</title>
+    <meta name="description" content="Convierte el tráfico de internet en clientes reales para tu negocio mediante páginas web profesionales, publicidad digital estratégica y diseño publicitario.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            black: '#030303',
+                            blue: '#0055ff',
+                            cyan: '#00eeff',
+                            purple: '#8800ff'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-black text-white font-sans antialiased overflow-x-hidden">
+
+    <!-- Glowing Background Effects -->
+    <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+        <div class="absolute top-[-10%] left-[-10%] w-[40vw] h-[40vw] rounded-full bg-brand-blue/20 blur-[120px]"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[40vw] h-[40vw] rounded-full bg-brand-purple/20 blur-[120px]"></div>
+        <div class="absolute top-[40%] left-[50%] w-[30vw] h-[30vw] rounded-full bg-brand-cyan/10 blur-[100px] translate-x-[-50%]"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass border-b border-white/10 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <i data-lucide="zap" class="w-6 h-6 text-brand-cyan"></i>
+                <span class="text-xl font-bold tracking-tight">BlashiE</span>
+            </div>
+
+
+
+<div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+                <a href="#inicio" class="hover:text-white transition-colors">Inicio</a>
+                <a href="#problema" class="hover:text-white transition-colors">El Problema</a>
+                <a href="#servicios" class="hover:text-white transition-colors">Servicios</a>
+                <a href="#nosotros" class="hover:text-white transition-colors">Nosotros</a>
+                <a href="#contacto" class="hover:text-white transition-colors">Contacto</a>
+            </div>
+            <a href="https://wa.me/593984953253" target="_blank" class="hidden md:inline-flex items-center justify-center h-10 px-6 rounded-full bg-white text-black font-semibold hover:bg-gray-100 transition-colors shadow-[0_0_20px_rgba(255,255,255,0.1)]">
+                Cotizar ahora
+            </a>
+            <button class="md:hidden text-white" id="mobile-menu-btn">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="relative z-10 pt-20">
+        
+        <!-- 1. Hero Section -->
+        <section id="inicio" class="min-h-[90vh] flex flex-col items-center justify-center text-center px-6 py-20 relative">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 backdrop-blur-md mb-8 gs-reveal">
+                <i data-lucide="sparkles" class="w-4 h-4 text-brand-purple"></i>
+                <span class="text-sm font-medium text-gray-300">Somos los que te ayudan a generar más para tu negocio</span>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight mb-6 gs-reveal">
+                Haz crecer tu negocio con <br class="hidden md:block">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-blue via-brand-cyan to-brand-purple">
+                    marketing digital inteligente
+                </span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10 gs-reveal">
+                Convierte el tráfico de internet en clientes reales para tu negocio mediante páginas web profesionales, publicidad digital estratégica y diseño publicitario de alto impacto.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center gap-4 gs-reveal">
+                <a href="https://wa.me/593984953253" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center h-12 px-8 rounded-full bg-brand-blue text-white font-semibold hover:bg-blue-600 transition-all hover:scale-105 shadow-[0_0_30px_rgba(0,85,255,0.3)] gap-2">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    Hablar por WhatsApp
+                </a>
+                <a href="#contacto" class="w-full sm:w-auto inline-flex items-center justify-center h-12 px-8 rounded-full border border-white/20 bg-white/5 hover:bg-white/10 transition-colors font-medium">
+                    Solicitar Cotización
+                </a>
+            </div>
+        </section>
+
+        <!-- 2. Problem Section -->
+        <section id="problema" class="py-24 px-6 border-t border-white/10 bg-black/50">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center max-w-3xl mx-auto mb-16 gs-reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">¿Por qué no consigues clientes online?</h2>
+                    <p class="text-gray-400 text-lg">Muchos negocios hoy tienen grandes productos o servicios, pero no logran atraer suficientes clientes por internet. Las razones más comunes son:</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Card 1 -->
+                    <div class="glass p-6 rounded-2xl border border-white/5 hover:border-brand-cyan/30 transition-colors gs-reveal">
+                        <div class="w-12 h-12 rounded-full bg-red-500/10 flex items-center justify-center mb-4 border border-red-500/20">
+                            <i data-lucide="globe-2" class="w-6 h-6 text-red-400"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Sin presencia web</h3>
+                        <p class="text-gray-400 text-sm">No tienen una página web profesional que genere confianza.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="glass p-6 rounded-2xl border border-white/5 hover:border-brand-cyan/30 transition-colors gs-reveal">
+                        <div class="w-12 h-12 rounded-full bg-orange-500/10 flex items-center justify-center mb-4 border border-orange-500/20">
+                            <i data-lucide="megaphone-off" class="w-6 h-6 text-orange-400"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Cero publicidad</h3>
+                        <p class="text-gray-400 text-sm">No utilizan publicidad digital para llegar a nuevas audiencias.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="glass p-6 rounded-2xl border border-white/5 hover:border-brand-cyan/30 transition-colors gs-reveal">
+                        <div class="w-12 h-12 rounded-full bg-yellow-500/10 flex items-center justify-center mb-4 border border-yellow-500/20">
+                            <i data-lucide="search-x" class="w-6 h-6 text-yellow-400"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Invisibles en Google</h3>
+                        <p class="text-gray-400 text-sm">Cuando los clientes buscan sus servicios, no aparecen.</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="glass p-6 rounded-2xl border border-white/5 hover:border-brand-cyan/30 transition-colors gs-reveal">
+                        <div class="w-12 h-12 rounded-full bg-purple-500/10 flex items-center justify-center mb-4 border border-purple-500/20">
+                            <i data-lucide="frown" class="w-6 h-6 text-purple-400"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Redes sin ventas</h3>
+                        <p class="text-gray-400 text-sm">Tienen likes, pero sus redes sociales no generan ingresos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Solution & 4. About Us -->
+        <section id="nosotros" class="py-24 px-6">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1 relative gs-reveal">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-brand-blue to-brand-purple rounded-3xl blur-2xl opacity-20"></div>
+                    <div class="glass rounded-3xl p-8 md:p-12 relative border border-white/10">
+                        <i data-lucide="target" class="w-12 h-12 text-brand-cyan mb-6"></i>
+                        <h3 class="text-2xl font-bold mb-4">Nuestra Solución</h3>
+                        <p class="text-gray-300 mb-6 leading-relaxed">
+                            En <span class="text-white font-semibold">BlashiE</span> ayudamos a negocios y emprendedores a mejorar su presencia digital, atraer más clientes y aumentar sus ventas mediante estrategias modernas de marketing digital.
+                        </p>
+                        <h3 class="text-xl font-bold mb-2">Nuestro Objetivo</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Ayudar a cada negocio a crecer, posicionarse y generar más ventas utilizando herramientas digitales, creatividad y estrategias publicitarias efectivas.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="order-1 lg:order-2 gs-reveal">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6">Sobre nosotros</h2>
+                    <p class="text-lg text-gray-400 mb-6">
+                        BlashiE es una empresa especializada en marketing digital, desarrollo web y diseño publicitario.
+                    </p>
+                    <p class="text-gray-400 mb-8">
+                        Esta iniciativa nace al identificar la necesidad de muchos negocios de mejorar su presencia digital, ya que muchos emprendedores y empresas no cuentan con publicidad efectiva o una página web profesional que les permita atraer más clientes.
+                    </p>
+                    <div class="flex items-center gap-4 text-brand-cyan font-medium">
+                        <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+                        Diseño Limpio y Tecnológico
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Services -->
+        <section id="servicios" class="py-24 px-6 border-t border-white/10 bg-black/50">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center max-w-3xl mx-auto mb-16 gs-reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Nuestros Servicios</h2>
+                    <p class="text-gray-400 text-lg">Soluciones integrales para digitalizar y escalar tu empresa.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Web Dev -->
+                    <div class="glass p-8 rounded-3xl border border-white/5 hover:border-brand-blue/50 transition-all duration-300 hover:-translate-y-2 group gs-reveal">
+                        <div class="w-14 h-14 rounded-2xl bg-brand-blue/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <i data-lucide="layout-template" class="w-7 h-7 text-brand-blue"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Desarrollo Web</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Creamos páginas web modernas, rápidas y optimizadas para generar clientes y mejorar la presencia digital de tu negocio.
+                        </p>
+                    </div>
+                    
+                    <!-- Ads -->
+                    <div class="glass p-8 rounded-3xl border border-white/5 hover:border-brand-purple/50 transition-all duration-300 hover:-translate-y-2 group gs-reveal">
+                        <div class="w-14 h-14 rounded-2xl bg-brand-purple/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <i data-lucide="mouse-pointer-click" class="w-7 h-7 text-brand-purple"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Publicidad Digital</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                            Creamos y gestionamos campañas publicitarias enfocadas en atraer clientes potenciales.
+                        </p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li class="flex items-center gap-2"><i data-lucide="arrow-right" class="w-3 h-3 text-brand-purple"></i> Facebook & Instagram Ads</li>
+                            <li class="flex items-center gap-2"><i data-lucide="arrow-right" class="w-3 h-3 text-brand-purple"></i> Google Ads</li>
+                            <li class="flex items-center gap-2"><i data-lucide="arrow-right" class="w-3 h-3 text-brand-purple"></i> WhatsApp Marketing</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Design -->
+                    <div class="glass p-8 rounded-3xl border border-white/5 hover:border-brand-cyan/50 transition-all duration-300 hover:-translate-y-2 group gs-reveal">
+                        <div class="w-14 h-14 rounded-2xl bg-brand-cyan/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <i data-lucide="pen-tool" class="w-7 h-7 text-brand-cyan"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Diseño Publicitario</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                            Diseñamos material visual profesional para fortalecer la imagen de tu negocio.
+                        </p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li class="flex items-center gap-2"><i data-lucide="arrow-right" class="w-3 h-3 text-brand-cyan"></i> Artes y Banners</li>
+                            <li class="flex items-center gap-2"><i data-lucide="arrow-right" class="w-3 h-3 text-brand-cyan"></i> Pancartas y Lonas</li>
+                            <li class="flex items-center gap-2"><i data-lucide="arrow-right" class="w-3 h-3 text-brand-cyan"></i> Cuadros LED</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Benefits -->
+        <section class="py-24 px-6 overflow-hidden relative">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 gs-reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Beneficios de trabajar con nosotros</h2>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center shrink-0 mt-1">
+                                <i data-lucide="eye" class="w-5 h-5 text-brand-cyan"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold">Más visibilidad</h4>
+                                <p class="text-gray-400 text-sm">Tu negocio será encontrado por las personas correctas en el momento indicado.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center shrink-0 mt-1">
+                                <i data-lucide="users" class="w-5 h-5 text-brand-blue"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold">Más clientes potenciales</h4>
+                                <p class="text-gray-400 text-sm">Aumenta el volumen de personas interesadas en tus productos o servicios.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center shrink-0 mt-1">
+                                <i data-lucide="briefcase" class="w-5 h-5 text-brand-purple"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold">Asesoría y Diseño Profesional</h4>
+                                <p class="text-gray-400 text-sm">Te acompañamos en todo el proceso con estrategias y artes de alto nivel.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 w-full gs-reveal">
+                    <!-- Abstract visual representation -->
+                    <div class="aspect-square rounded-full border border-white/10 bg-gradient-to-br from-brand-blue/20 to-brand-purple/20 p-8 relative animate-[spin_20s_linear_infinite]">
+                        <div class="w-full h-full rounded-full border border-white/5 flex items-center justify-center bg-black">
+                            <i data-lucide="rocket" class="w-16 h-16 text-white animate-[spin_20s_linear_infinite_reverse]"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CTA -->
+        <section class="py-24 px-6">
+            <div class="max-w-5xl mx-auto rounded-3xl bg-gradient-to-r from-brand-blue/20 via-brand-purple/20 to-brand-cyan/20 p-[1px] gs-reveal">
+                <div class="bg-brand-black rounded-3xl p-10 md:p-16 text-center relative overflow-hidden glass">
+                    <div class="relative z-10">
+                        <h2 class="text-4xl md:text-5xl font-bold mb-6">Haz crecer tu negocio hoy mismo.</h2>
+                        <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+                            Contáctanos y descubre cómo podemos ayudarte a atraer más clientes y aumentar tus ventas.
+                        </p>
+                        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                            <a href="https://wa.me/593984953253" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center h-14 px-8 rounded-full bg-white text-black font-bold hover:bg-gray-200 transition-colors gap-2">
+                                <i data-lucide="message-square" class="w-5 h-5"></i>
+                                Contactar por WhatsApp
+                            </a>
+                            <a href="#contacto" class="w-full sm:w-auto inline-flex items-center justify-center h-14 px-8 rounded-full border border-white/20 bg-transparent hover:bg-white/10 transition-colors font-medium">
+                                Solicitar Cotización
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Contact & Footer -->
+        <section id="contacto" class="py-24 px-6 border-t border-white/10 bg-black/80">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+                
+                <div class="gs-reveal">
+                    <h2 class="text-3xl font-bold mb-8">Ponte en contacto</h2>
+                    
+                    <div class="space-y-6 mb-10">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center shrink-0 border border-white/10">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-gray-300"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">Ubicación</h4>
+                                <p class="text-gray-400 text-sm">Mucho Lote 2 – Alameda del Río<br>Manzana 2784 Villa 17<br>Guayaquil, Ecuador</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center shrink-0 border border-white/10">
+                                <i data-lucide="phone" class="w-5 h-5 text-gray-300"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">Teléfonos</h4>
+                                <a href="tel:0984953253" class="block text-gray-400 text-sm hover:text-white transition-colors">0984953253</a>
+                                <a href="tel:0968255765" class="block text-gray-400 text-sm hover:text-white transition-colors">0968255765</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form class="space-y-4" onsubmit="event.preventDefault(); alert('Mensaje enviado. Nos pondremos en contacto pronto.');">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <input type="text" placeholder="Nombre" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-blue transition-colors">
+                            <input type="email" placeholder="Email" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-blue transition-colors">
+                        </div>
+                        <textarea placeholder="¿En qué podemos ayudarte?" required rows="4" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-blue transition-colors"></textarea>
+                        <button type="submit" class="w-full h-12 rounded-xl bg-brand-blue text-white font-medium hover:bg-blue-600 transition-colors">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Map -->
+                <div class="h-[500px] rounded-3xl overflow-hidden border border-white/10 gs-reveal">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.050638062879!2d-79.9242981!3d-2.094593!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902d0d0f2b8d0c27%3A0x2a14bf689cc3b35!2sMucho%20Lote%202!5e0!3m2!1sen!2sec!4v1700000000000!5m2!1sen!2sec" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; filter: invert(90%) hue-rotate(180deg);" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-white/10 py-8 text-center text-gray-500 text-sm relative z-10 bg-brand-black">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 BlashiE. Todos los derechos reservados.</p>
+            <div class="flex items-center gap-4">
+                <span>Guayaquil, Ecuador</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/593984953253" target="_blank" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-lg shadow-[#25D366]/30 hover:scale-110 transition-transform">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+    </a>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-brand-black/95 backdrop-blur-xl z-[60] hidden flex-col items-center justify-center space-y-8 text-2xl font-bold opacity-0 transition-opacity duration-300">
+        <button id="close-menu-btn" class="absolute top-6 right-6 text-white">
+            <i data-lucide="x" class="w-8 h-8"></i>
+        </button>
+        <a href="#inicio" class="mobile-link hover:text-brand-blue transition-colors">Inicio</a>
+        <a href="#problema" class="mobile-link hover:text-brand-blue transition-colors">El Problema</a>
+        <a href="#servicios" class="mobile-link hover:text-brand-blue transition-colors">Servicios</a>
+        <a href="#nosotros" class="mobile-link hover:text-brand-blue transition-colors">Nosotros</a>
+        <a href="#contacto" class="mobile-link hover:text-brand-blue transition-colors">Contacto</a>
+    </div>
+
+    <!-- GSAP & Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
